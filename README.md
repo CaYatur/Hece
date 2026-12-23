@@ -2,6 +2,10 @@
 
 Sözünü yaz, tarzını ve solistini seç; şarkının melodisi, düzenlemesi ve vokali tarayıcında hazırlansın. [English](README.en.md)
 
+**Uygulamayı aç: https://cayatur.github.io/Hece/**
+
+Telefonda da çalışır; tarayıcı menüsünden "Ana ekrana ekle" dersen uygulama gibi açılır.
+
 - **Altı tarz:** arena rock, synthpop, dans, Anadolu, balad, trap
 - **Solistler:** Tizemi, Kovaru, ikisinin düeti, Encore solisti, kendi yaptığın karakter sesi ya da kendi kaydın
 - **Melodi:** Her hecenin notasını sürükleyerek değiştirebilir, bir bölüme başka melodi isteyebilirsin

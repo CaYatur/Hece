@@ -2,6 +2,10 @@
 
 Write your lyrics, pick a style and a singer; the melody, arrangement and vocals are made in your browser. [Türkçe](README.md)
 
+**Open the app: https://cayatur.github.io/Hece/**
+
+It also works on phones; choose "Add to Home screen" in the browser menu to open it like an app.
+
 - **Six styles:** arena rock, synthpop, dance, Anatolian, ballad, trap
 - **Singers:** Tizemi, Kovaru, a duet, the Encore singer, a character voice you make, or your own recording
 - **Melody:** drag any syllable to another note, or ask for a new melody for one section
