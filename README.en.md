@@ -6,7 +6,7 @@ Write your lyrics, pick a style and a singer; the melody, arrangement and vocals
 
 It also works on phones; choose "Add to Home screen" in the browser menu to open it like an app.
 
-- **Six styles:** arena rock, synthpop, dance, Anatolian, ballad, trap
+- **Sixteen styles:** arena rock, synthpop, dance, Anatolian, ballad, trap, punk, metal, disco, lo-fi, reggae, Latin, acoustic, arabesque, drum & bass, jazz
 - **Singers:** Tizemi, Kovaru, a duet, the Encore singer, a character voice you make, or your own recording
 - **Melody:** drag any syllable to another note, or ask for a new melody for one section
 - **Lyric timing:** the LRC file is made automatically, also for your own recording

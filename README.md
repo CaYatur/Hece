@@ -6,7 +6,7 @@ Sözünü yaz, tarzını ve solistini seç; şarkının melodisi, düzenlemesi v
 
 Telefonda da çalışır; tarayıcı menüsünden "Ana ekrana ekle" dersen uygulama gibi açılır.
 
-- **Altı tarz:** arena rock, synthpop, dans, Anadolu, balad, trap
+- **On altı tarz:** arena rock, synthpop, dans, Anadolu, balad, trap, punk, metal, disko, lo-fi, reggae, latin, akustik, arabesk, drum & bass, caz
 - **Solistler:** Tizemi, Kovaru, ikisinin düeti, Encore solisti, kendi yaptığın karakter sesi ya da kendi kaydın
 - **Melodi:** Her hecenin notasını sürükleyerek değiştirebilir, bir bölüme başka melodi isteyebilirsin
 - **Söz zamanları:** LRC dosyası kendiliğinden hazırlanır, kendi kaydını yüklediğinde de

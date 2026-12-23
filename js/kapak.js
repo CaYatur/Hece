@@ -1,5 +1,6 @@
 // Hazır kapak: düz renk, büyük başlık, solistin çizimi
-const RENK = { arena: ['#c7261d', '#fff', '#17171b'], neon: ['#1d2a6b', '#fff', '#ff5d73'], dans: ['#c9f53a', '#17181c', '#17181c'], anadolu: ['#0c6e70', '#fcf4df', '#f2c14e'], gece: ['#e8b98a', '#26262c', '#7a3420'], trap: ['#17171b', '#fff', '#dc2626'] };
+const RENK = { arena: ['#c7261d', '#fff', '#17171b'], neon: ['#1d2a6b', '#fff', '#ff5d73'], dans: ['#c9f53a', '#17181c', '#17181c'], anadolu: ['#0c6e70', '#fcf4df', '#f2c14e'], gece: ['#e8b98a', '#26262c', '#7a3420'], trap: ['#17171b', '#fff', '#dc2626'],
+  punk: ['#f4e409', '#17171b', '#e0218a'], metal: ['#3a3d42', '#f4f4f5', '#c7261d'], disko: ['#6b1d5c', '#ffe9c7', '#ffb11a'], lofi: ['#5f7f78', '#f6efe0', '#f0b8a0'], reggae: ['#1f7a3d', '#fdf3d0', '#f5c518'], latin: ['#e8501f', '#fff3df', '#1c2b4a'], akustik: ['#e9dcc3', '#2c2620', '#b5562b'], arabesk: ['#5a1220', '#f5e2bd', '#d9a441'], dnb: ['#12343b', '#e9f6f2', '#7ee04b'], caz: ['#20335c', '#f7ecd2', '#e39a3b'] };
 const resim = (u) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = u; }); const ONB = {};
 export async function kapakCiz(p, B = 1000) {
   const c = document.createElement('canvas'); c.width = c.height = B; const x = c.getContext('2d'); if (p.kapak) { const i = await resim(p.kapak), k = Math.min(i.width, i.height); x.drawImage(i, (i.width - k) / 2, (i.height - k) / 2, k, k, 0, 0, B, B); return c; }
